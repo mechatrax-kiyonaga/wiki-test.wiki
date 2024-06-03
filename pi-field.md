@@ -32,3 +32,8 @@
 ![内部レイアウト図](../raw/main/image/pifield-inside.png)
 内部レイアウト図の画像ファイルは次のリンクからダウンロードできます。  
 [内部レイアウト図](../blob/main/image/pifield-inside.png)
+
+## 4. マニュアル
+
+Pi-field のマニュアル一覧は次のリンク先から参照できます。  
+[Pi-field マニュアル一覧](../src/patch2.1/manual)

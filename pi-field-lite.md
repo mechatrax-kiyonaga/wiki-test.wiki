@@ -32,3 +32,7 @@
 ![内部レイアウト図](../raw/main/image/pifieldlite-inside.png) 
 内部レイアウト図の画像ファイルは次のリンクからダウンロードできます。  
 [内部レイアウト図](../blob/main/image/pifieldlite-inside.png)
+
+## 4. マニュアル
+Pi-field Lite のマニュアル一覧は次のリンク先から参照できます。  
+[Pi-field Lite マニュアル一覧](../src/patch2.1/manual-lite)
